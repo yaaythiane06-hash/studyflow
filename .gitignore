@@ -7,3 +7,6 @@ __pycache__/
 *.pyc
 # Secrets (mots de passe, clés)
 .env
+.env.*
+!.env.example
+.venv/
